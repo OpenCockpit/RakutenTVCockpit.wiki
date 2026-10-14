@@ -1,0 +1,30 @@
+[1mdiff --git a/User-Guide.md b/User-Guide.md[m
+[1mindex b979f14..ac4c462 100755[m
+[1m--- a/User-Guide.md[m
+[1m+++ b/User-Guide.md[m
+[36m@@ -33,6 +33,7 @@[m [mInstall the package `enigma2-plugin-extensions-rakutentvcockpit`. It needs these[m
+ | `enigma2-plugin-extensions-epgimport` | importing the programme guide |[m
+ | `enigma2-plugin-skincomponents-componentscockpit` | common screen components |[m
+ | `enigma2-plugin-systemplugins-jobcockpit` | background jobs |[m
+[32m+[m[32m| `enigma2-plugin-systemplugins-streamproxycockpit` | the stream proxy: plays and records the streams |[m
+ [m
+ Your receiver needs a working internet connection. Rakuten TV's channels depend on the region, see [Available regions](#available-regions).[m
+ [m
+[36m@@ -66,7 +67,7 @@[m [mWithin a bouquet the channels are grouped by Rakuten TV's categories.[m
+ - The line *Live-TV Bouquet last updated* at the bottom of the main screen shows when the last update ran. If it says *needs updating*, press **GREEN**.[m
+ - Changing the **Region** or a bouquet region in the settings starts an update when you save.[m
+ - A region that returns no channels (Rakuten TV not available there, or geo-blocked) is skipped. An update started from the plugin tells you; the automatic one only logs it.[m
+[31m-- The address of each channel is fetched when the bouquet is built. If a channel stops playing, update the bouquet.[m
+[32m+[m[32m- The address of a channel is not stored in the bouquet: the stream proxy looks it up each time you start the channel.[m
+ [m
+ ### Programme guide (EPG)[m
+ [m
+[36m@@ -184,7 +185,7 @@[m [mPress **GREEN** in the plugin and wait for the progress to finish. If you get *T[m
+ Install the **EPGImport** plugin and update the bouquet again (**GREEN**).[m
+ [m
+ **A channel does not start, or stopped working after some time.**[m
+[31m-Update the bouquet (**GREEN**): the channel addresses are renewed with every update. If one channel keeps failing, it may be off air; other channels are not affected.[m
+[32m+[m[32mZap away and back: the address of the channel is looked up again. If one channel keeps failing, it may be off air; other channels are not affected.[m
+ [m
+ **I changed the region but the channels are the old ones.**[m
+ The bouquet is only rewritten by an update. Press **GREEN**, or save the settings with a changed region.[m

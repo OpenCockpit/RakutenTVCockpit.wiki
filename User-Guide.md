@@ -33,6 +33,7 @@ Install the package `enigma2-plugin-extensions-rakutentvcockpit`. It needs these
 | `enigma2-plugin-extensions-epgimport` | importing the programme guide |
 | `enigma2-plugin-skincomponents-componentscockpit` | common screen components |
 | `enigma2-plugin-systemplugins-jobcockpit` | background jobs |
+| `enigma2-plugin-systemplugins-streamproxycockpit` | the stream proxy: plays and records the streams |
 
 Your receiver needs a working internet connection. Rakuten TV's channels depend on the region, see [Available regions](#available-regions).
 
@@ -66,7 +67,7 @@ Within a bouquet the channels are grouped by Rakuten TV's categories.
 - The line *Live-TV Bouquet last updated* at the bottom of the main screen shows when the last update ran. If it says *needs updating*, press **GREEN**.
 - Changing the **Region** or a bouquet region in the settings starts an update when you save.
 - A region that returns no channels (Rakuten TV not available there, or geo-blocked) is skipped. An update started from the plugin tells you; the automatic one only logs it.
-- The address of each channel is fetched when the bouquet is built. If a channel stops playing, update the bouquet.
+- The address of a channel is not stored in the bouquet: the stream proxy looks it up each time you start the channel.
 
 ### Programme guide (EPG)
 
@@ -184,7 +185,7 @@ Press **GREEN** in the plugin and wait for the progress to finish. If you get *T
 Install the **EPGImport** plugin and update the bouquet again (**GREEN**).
 
 **A channel does not start, or stopped working after some time.**
-Update the bouquet (**GREEN**): the channel addresses are renewed with every update. If one channel keeps failing, it may be off air; other channels are not affected.
+Zap away and back: the address of the channel is looked up again. If one channel keeps failing, it may be off air; other channels are not affected.
 
 **I changed the region but the channels are the old ones.**
 The bouquet is only rewritten by an update. Press **GREEN**, or save the settings with a changed region.
