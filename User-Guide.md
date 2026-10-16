@@ -132,7 +132,7 @@ Open the settings with **MENU** in the plugin.
 | **Region** | Region of the channel list in the browser. |
 | **Live-TV bouquet 1 ... 5** | One region per bouquet; leave at *None* for no bouquet. The next entry appears once the previous one is set. |
 | **Picon type** | Picon naming: service name, service reference, or none. |
-| **Automatic update check** | Check for a newer plugin version when the plugin is opened. |
+| **Automatic update check** | Check for a newer version of the plugin and of StreamProxyCockpit when the plugin is opened. If there is one, you are asked whether to install it (both together if both have one). |
 | **Data location** | Where the M3U and XMLTV files are stored (default `/etc/enigma2`). |
 | **Log level** | How much the plugin writes to the debug log. Use *DEBUG* only when you look for a problem. |
 
