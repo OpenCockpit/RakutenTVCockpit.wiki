@@ -125,7 +125,7 @@ Timeshift (pause live TV) works if you use the TimeshiftCockpit plugin and have 
 
 Open the settings with **MENU** in the plugin.
 
-![Settings](r2.jpg)
+![Settings](r3.jpg)
 
 | Setting | Meaning |
 |---|---|
